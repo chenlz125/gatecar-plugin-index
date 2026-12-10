@@ -21,6 +21,26 @@
           "requires_host": ">=1.4.3"
         }
       ]
+    },
+    {
+      "id": "liumian-vision",
+      "name": "流眄视觉开发套件 · V2",
+      "kind": "code",
+      "description": "将华工智能车队流眄（maomao23314/22_smart_car_SCUT_vision）的 C 视觉示例、逆透视接口和光照测试模型适配为 GateCar V2 独立插件。提供 C/C++ 语法高亮、行号、编译诊断、相机/边界调试、曝光与光斑测试；原作者和 GPL-3.0 来源保留在 README/NOTICE。支持三轮差速与四轮舵机，需要宿主支持的 GCC/Clang。正常 ZIP 安装使用，无需修改宿主。",
+      "author": "chenlz125",
+      "category": "视觉开发与调试",
+      "engines": [
+        "differential",
+        "front_steer"
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "github_url": "https://github.com/chenlz125/gatecar-liumian-vision",
+          "commit": "bdfba854e145633b57fd3ddc342e8b56e0f6cee7",
+          "requires_host": ">=1.4.3"
+        }
+      ]
     }
   ]
 }
