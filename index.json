@@ -6,7 +6,7 @@
       "id": "thread-the-needle",
       "name": "穿针引线插件 · 场地工作室",
       "kind": "code",
-      "description": "穿针引线场地与地图编辑器合并插件。内置三门训练场，支持新建地图、场地尺寸和元素设置、门序调整、JSON 导入导出，以及在 GateCar APP 内编辑并应用到三轮差速或四轮舵机仿真。无需打开外部软件。升级前请导出旧地图，卸载旧场地包和旧编辑器后安装本合并包。",
+      "description": "穿针引线场地与地图编辑器合并插件。内置三门训练场，支持新建地图、场地尺寸和元素设置、门序调整、JSON 导入导出，以及在 GateCar APP 内编辑并应用到三轮差速或四轮舵机仿真。2.0.1 修复应用后主画面仍显示旧地图的问题；已安装 2.0.0 可直接更新。入口与 PVC 工作室同级，无需打开外部软件。旧拆分包用户升级前请先导出地图备份，再改装本合并包。",
       "author": "chenlz125",
       "category": "穿针引线",
       "engines": [
@@ -14,6 +14,12 @@
         "front_steer"
       ],
       "versions": [
+        {
+          "version": "2.0.1",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "2297c0dea334aa32e4515d300bcb17596444fa55",
+          "requires_host": ">=1.4.3"
+        },
         {
           "version": "2.0.0",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
@@ -52,7 +58,7 @@
       "id": "pvc-workshop",
       "name": "PVC 赛道工作室 · V2",
       "kind": "code",
-      "description": "1.0.1 修复打包版 APP 启用时报 threewheel.track 模块缺失。将 wwumingxu/PVC-Simulator 的元件赛道拼装、吸附编辑、设施校验和三维自由预览适配为 GateCar V2 独立插件。顶部入口与场地工作室同级，拼装、相机取像、自动保存和双车型试跑全部在 APP 内完成；资源随包，不依赖外部网页/CDN 或独立模拟器。保留 MIT 版权、固定来源提交和逐文件溯源；不分发另有授权范围的 USTB 控制器。坡道保留三维展示，原生取像和试跑按平面模型处理；应用后为理想演示，可另选宿主视觉控制器。",
+      "description": "1.0.2 修复应用赛道后主仿真画面不刷新的问题。1.0.1 修复打包版 APP 启用时报 threewheel.track 模块缺失。将 wwumingxu/PVC-Simulator 的元件赛道拼装、吸附编辑、设施校验和三维自由预览适配为 GateCar V2 独立插件。顶部入口与场地工作室同级，拼装、相机取像、自动保存和双车型试跑全部在 APP 内完成；资源随包，不依赖外部网页/CDN 或独立模拟器。保留 MIT 版权、固定来源提交和逐文件溯源；不分发另有授权范围的 USTB 控制器。坡道保留三维展示，原生取像和试跑按平面模型处理；应用后为理想演示，可另选宿主视觉控制器。",
       "author": "chenlz125",
       "category": "赛道编辑与视觉预览",
       "engines": [
@@ -60,6 +66,12 @@
         "front_steer"
       ],
       "versions": [
+        {
+          "version": "1.0.2",
+          "github_url": "https://github.com/chenlz125/gatecar-pvc-workshop",
+          "commit": "688a1d1c0c02ef7eadf47e2b73131dc91070e8cc",
+          "requires_host": ">=1.4.3"
+        },
         {
           "version": "1.0.1",
           "github_url": "https://github.com/chenlz125/gatecar-pvc-workshop",
