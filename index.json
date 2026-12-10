@@ -17,7 +17,7 @@
         {
           "version": "2.0.1",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
-          "commit": "eaa4f6b7f21ac540b73d129cc9b4364a37136c7b",
+          "commit": "2297c0dea334aa32e4515d300bcb17596444fa55",
           "requires_host": ">=1.4.3"
         },
         {
@@ -69,7 +69,7 @@
         {
           "version": "1.0.2",
           "github_url": "https://github.com/chenlz125/gatecar-pvc-workshop",
-          "commit": "3216a7b9d7220a41ef30a7b6a2149101b7aa72f2",
+          "commit": "b1ce22ac62f5ca10bc15cd27dc8c362f73884236",
           "requires_host": ">=1.4.3"
         },
         {
