@@ -1,5 +1,26 @@
 {
   "schema": "gatecar.market.v1",
   "title": "GateCar 社区插件目录",
-  "plugins": []
+  "plugins": [
+    {
+      "id": "thread-the-needle",
+      "name": "穿针引线插件 · 场地工作室",
+      "kind": "code",
+      "description": "穿针引线场地与地图编辑器合并插件。内置三门训练场，支持新建地图、场地尺寸和元素设置、门序调整、JSON 导入导出，以及在 GateCar APP 内编辑并应用到三轮差速或四轮舵机仿真。无需打开外部软件。升级前请导出旧地图，卸载旧场地包和旧编辑器后安装本合并包。",
+      "author": "chenlz125",
+      "category": "穿针引线",
+      "engines": [
+        "differential",
+        "front_steer"
+      ],
+      "versions": [
+        {
+          "version": "2.0.0",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "eb19268a9b3350a07e45bdf60de9be883d9c1cb5",
+          "requires_host": ">=1.4.3"
+        }
+      ]
+    }
+  ]
 }
