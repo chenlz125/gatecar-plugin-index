@@ -1,5 +1,26 @@
 {
   "schema": "gatecar.market.v1",
   "title": "GateCar 社区插件目录",
-  "plugins": []
+  "plugins": [
+    {
+      "id": "thread-the-needle",
+      "name": "穿针引线仿真插件",
+      "kind": "map",
+      "description": "4 m × 3.65 m 三门训练场，附离线地图编辑器。支持三轮差速与四轮舵机场地载入和步进；完整跑圈尚未验收，栅格地和矮丘目前保留元数据。",
+      "author": "chenlz125",
+      "category": "场地与地图",
+      "engines": [
+        "differential",
+        "front_steer"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "dd390fa5417cc2b7d5bef923b6c080724a8d0b25",
+          "requires_host": ">=1.4.3"
+        }
+      ]
+    }
+  ]
 }
