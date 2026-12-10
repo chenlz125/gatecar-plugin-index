@@ -15,6 +15,12 @@
       ],
       "versions": [
         {
+          "version": "1.1.1",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "34731901a4b347459bc9ae056f795612df0e2ee5",
+          "requires_host": ">=1.4.3"
+        },
+        {
           "version": "1.1.0",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
           "commit": "c98cbfef709100ca830e7f1f7cf31063b8270e59",
@@ -40,6 +46,12 @@
         "front_steer"
       ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "f574e51d8db0783a35b3581f24cbcde64035ddd0",
+          "requires_host": ">=1.4.3"
+        },
         {
           "version": "1.1.0",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
