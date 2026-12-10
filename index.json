@@ -47,6 +47,26 @@
           "requires_host": ">=1.4.3"
         }
       ]
+    },
+    {
+      "id": "pvc-workshop",
+      "name": "PVC 赛道工作室 · V2",
+      "kind": "code",
+      "description": "将 wwumingxu/PVC-Simulator 的元件赛道拼装、吸附编辑、设施校验和三维自由预览适配为 GateCar V2 独立插件。顶部入口与场地工作室同级，拼装、相机取像、自动保存和双车型试跑全部在 APP 内完成；资源随包，不依赖外部网页/CDN 或独立模拟器。保留 MIT 版权、固定来源提交和逐文件溯源；不分发另有授权范围的 USTB 控制器。坡道保留三维展示，原生取像和试跑按平面模型处理；应用后为理想演示，可另选宿主视觉控制器。",
+      "author": "chenlz125",
+      "category": "赛道编辑与视觉预览",
+      "engines": [
+        "differential",
+        "front_steer"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "github_url": "https://github.com/chenlz125/gatecar-pvc-workshop",
+          "commit": "50d19b89f714f3eb3e7e52d82e8342cf877f4a32",
+          "requires_host": ">=1.4.3"
+        }
+      ]
     }
   ]
 }
