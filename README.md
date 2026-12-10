@@ -10,7 +10,7 @@
 https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 ```
 
-“穿针引线仿真插件”和“穿针引线场地编辑器”两条旧记录保持下架。它们已合并为支持 APP 内编辑的单一 V2 插件，源码与安装说明见 [穿针引线 · 场地工作室](https://github.com/chenlz125/gatecar-thread-the-needle)。当前尚未将合并版重新加入索引。
+目录已收录 **穿针引线插件 · 场地工作室 2.0.0**，将穿针引线场地与地图编辑器合并为一个插件，支持在 APP 内新建地图、设置场地、编辑、应用和导出。源码与安装说明见 [穿针引线插件 · 场地工作室](https://github.com/chenlz125/gatecar-thread-the-needle)。升级前请先导出需要保留的地图，再卸载旧场地包和旧编辑器。索引仅保留合并后的一个条目。
 
 也可以使用“插件市场 → 安装插件”的 GitHub 仓库地址或本地 ZIP 入口安装插件。
 
