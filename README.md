@@ -10,7 +10,7 @@
 https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 ```
 
-目录已收录“穿针引线仿真插件”和“穿针引线场地编辑器”。创建、设置和导出场地时，安装并启用编辑器这一项，再从本体的插件功能入口打开完整编辑窗口。[查看使用步骤](https://github.com/chenlz125/gatecar-thread-the-needle#在本体中打开编辑器)
+“穿针引线仿真插件”和“穿针引线场地编辑器”已暂时从索引下架，正在合并为支持 APP 内编辑的单一插件。
 
 也可以使用“插件市场 → 安装插件”的 GitHub 仓库地址或本地 ZIP 入口安装插件。
 
