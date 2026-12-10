@@ -69,7 +69,7 @@
         {
           "version": "1.0.2",
           "github_url": "https://github.com/chenlz125/gatecar-pvc-workshop",
-          "commit": "b1ce22ac62f5ca10bc15cd27dc8c362f73884236",
+          "commit": "688a1d1c0c02ef7eadf47e2b73131dc91070e8cc",
           "requires_host": ">=1.4.3"
         },
         {
