@@ -17,7 +17,7 @@
         {
           "version": "2.1.0",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
-          "commit": "7d14e73d9a1e558e0fe933b099b33442a2b3216e",
+          "commit": "23071cd334196d7c500090255dbb1f53adf75dd8",
           "requires_host": ">=1.4.4"
         }
       ]
