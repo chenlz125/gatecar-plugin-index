@@ -6,7 +6,7 @@
       "id": "thread-the-needle",
       "name": "穿针引线插件 · 场地工作室",
       "kind": "code",
-      "description": "穿针引线场地与地图编辑器合并插件。内置三门训练场，支持新建地图、场地尺寸和元素设置、门序调整、JSON 导入导出，以及在 GateCar APP 内编辑并应用到三轮差速或四轮舵机仿真。2.0.1 修复应用后主画面仍显示旧地图的问题；已安装 2.0.0 可直接更新。入口与 PVC 工作室同级，无需打开外部软件。旧拆分包用户升级前请先导出地图备份，再改装本合并包。",
+      "description": "2.1.0 将穿针引线场地纠正为深色开放地面，包含白色门框/圆柱、网格和矮丘；不再生成 PVC 闭合白道。将场地布局和编辑器做成独立 V2 插件，APP 内应用与双车型调试。参考卓晴公开任务细则/答疑，README 与 NOTICE 说明来源、训练参数及物理限制。使用 GateCar 1.4.4 的真实相机和随机单门激励任务；支持提前切换、保持、断电和穿门记录。旧版本布局语义有误，已从市场候选中撤下；先在 APP 内升级宿主至 1.4.4，再更新工作室。入口与 PVC 工作室同级，无外部软件或服务器。",
       "author": "chenlz125",
       "category": "穿针引线",
       "engines": [
@@ -15,16 +15,10 @@
       ],
       "versions": [
         {
-          "version": "2.0.1",
+          "version": "2.1.0",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
-          "commit": "2297c0dea334aa32e4515d300bcb17596444fa55",
-          "requires_host": ">=1.4.3"
-        },
-        {
-          "version": "2.0.0",
-          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
-          "commit": "eb19268a9b3350a07e45bdf60de9be883d9c1cb5",
-          "requires_host": ">=1.4.3"
+          "commit": "223cd494d5b6f0309dacbc972d5eefd3e610ca4b",
+          "requires_host": ">=1.4.4"
         }
       ]
     },
