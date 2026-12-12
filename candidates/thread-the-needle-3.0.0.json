@@ -1,0 +1,25 @@
+{
+  "id": "thread-the-needle",
+  "name": "穿针引线插件 · 场地工作室",
+  "kind": "code",
+  "status": "source-preview",
+  "installable": false,
+  "platform": "Windows x64",
+  "source": {
+    "version": "3.0.0",
+    "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+    "commit": "fe96cdb80b1d92caa6ca917ae3d60d3eb0346b9e",
+    "requires_host": ">=1.4.5"
+  },
+  "engines": [
+    "differential",
+    "front_steer"
+  ],
+  "validation_build_sha256": {
+    "thread-the-needle.zip": "5ed8a535dff61c6c7a9796172b4ed0071ce88af9b083ed0491e37efbd15f7597",
+    "NeedleMini_Source.zip": "89876cb134804c84b9659272a6fb2aee81d82073533b39a9b0de6017259af995",
+    "NeedleMini_SW.zip": "51185e07bc830cb02b19a5066812f666a852a91e780c0774630bef08880d7803",
+    "NeedleMini_SDK.zip": "58759e62441905f7204a45e63c05fca7f79b48e404689bf47633365bae6664e0"
+  },
+  "notes": "源码提交不含 Unity 播放器。校验值来自维护者的本地构建，非 GitHub 源码归档。正式上架前需核对运行时分发授权，并固定、验证包含完整播放器的安装提交。"
+}

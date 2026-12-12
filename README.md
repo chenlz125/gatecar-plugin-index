@@ -10,7 +10,15 @@
 https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 ```
 
-目录已收录 **穿针引线插件 · 场地工作室 2.0.0**，将穿针引线场地与地图编辑器合并为一个插件，支持在 APP 内新建地图、设置场地、编辑、应用和导出。源码与安装说明见 [穿针引线插件 · 场地工作室](https://github.com/chenlz125/gatecar-thread-the-needle)。升级前请先导出需要保留的地图，再卸载旧场地包和旧编辑器。索引仅保留合并后的一个条目。
+**穿针引线插件 · 场地工作室** 当前市场版本为 [2.1.0](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v2.1.0)，需要 GateCar 1.4.4 或更高版本。升级前请导出需要保留的地图。
+
+### 3.0.0 源码预览
+
+[预览源码](https://github.com/chenlz125/gatecar-thread-the-needle/tree/fe96cdb80b1d92caa6ca917ae3d60d3eb0346b9e) · [候选版本和校验值](candidates/thread-the-needle-3.0.0.json) · [原生 SW 车模](https://github.com/chenlz125/gatecar-thread-the-needle/blob/fe96cdb80b1d92caa6ca917ae3d60d3eb0346b9e/models/NeedleMini_SW.zip) · [SDK](https://github.com/chenlz125/gatecar-thread-the-needle/blob/fe96cdb80b1d92caa6ca917ae3d60d3eb0346b9e/models/NeedleMini_SDK.zip)
+
+3.0.0 面向 Windows x64 和 GateCar 1.4.5，新增微型阿克曼样车、双视觉配置、七类传感器、Unity 物理试跑与标定工具。支持场地编辑与双车型原生应用。本次上传用于开发复核。源码归档不含已构建的 Unity 播放器，不能作为完整安装包。
+
+市场按固定提交下载仓库内容。候选记录单独保存，不进入可安装版本列表。核实运行时授权后，需用完整可安装的提交重新验证安装、试跑、回退和 SHA-256，再更新市场中的版本列表。
 
 也可以使用“插件市场 → 安装插件”的 GitHub 仓库地址或本地 ZIP 入口安装插件。
 
