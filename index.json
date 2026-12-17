@@ -6,7 +6,7 @@
       "id": "thread-the-needle",
       "name": "穿针引线插件 · 场地工作室",
       "kind": "code",
-      "description": "3.3.0 在 Windows x64 内置 Godot 4.6.3、Jolt 物理、Python 和 C/C++ 离线工具链，安装后直接试跑。支持 270 mm 小门、3–10 扇门、预排路线抽签、重复穿门、遮光计时和罚时。含微型阿克曼 SW 车模、CCD 与模拟 PAL、圆柱推移与倾倒、网格负压、标定和回放。小门及 9–10 门请点「Godot 试车」。原版地图入口兼容三轮差速与四轮舵机。GateCar 1.4.5 起，升级前请备份场地、设置和回放。",
+      "description": "依赖 Windows x64 版 GateCar 1.4.5 或兼容新版。3.3.1 支持滑块切换模拟 PAL 输出（80×60、160×120、320×240）、直径和高度均为 20 cm 的白色圆柱、按种子随机裁剪网格。含微型阿克曼 SW 车模、CCD、电磁、抽签计时、标定和回放。内置 Godot、Jolt、Python 和 C/C++ 工具链。270 mm 小门和 9–10 门请用「Godot 试车」。升级前请备份。",
       "author": "chenlz125",
       "category": "穿针引线",
       "engines": [
@@ -14,6 +14,12 @@
         "front_steer"
       ],
       "versions": [
+        {
+          "version": "3.3.1",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "07d69f332de7b53eb70af985d6a880e890383c71",
+          "requires_host": ">=1.4.5"
+        },
         {
           "version": "3.3.0",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
