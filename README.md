@@ -1,6 +1,6 @@
 # GateCar 社区插件目录
 
-把这个目录添加到 GateCar，就能在「插件市场」里查找社区插件、查看兼容版本并安装。**下文仅以「穿针引线插件 · 场地工作室 3.3.1」为例。** 你可以直接搜索自己需要的插件，无需先安装穿针引线。
+把这个目录添加到 GateCar，就能在「插件市场」里查找社区插件、查看兼容版本并安装。**下文仅以「穿针引线插件 · 场地工作室 3.3.2」为例。** 你可以直接搜索自己需要的插件，无需先安装穿针引线。
 
 ## 1. 添加社区索引
 
@@ -16,14 +16,16 @@ https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 
 在「发现插件」中搜索你需要的插件，核对作者、版本和运行要求，确认安装后到「插件管理」中启用。具体入口和用法请查看对应插件的说明。
 
-## 使用示例：穿针引线插件 · 场地工作室 3.3.1
+## 使用示例：穿针引线插件 · 场地工作室 3.3.2
 
 ### 安装示例插件
 
 1. 在「发现插件」中选中社区目录，搜索 **穿针引线**，打开「穿针引线插件 · 场地工作室」。
-2. 选择 **3.3.1**，核对作者 `chenlz125`、插件 ID `thread-the-needle` 和运行要求。这个版本适用于 **Windows x64、GateCar 1.4.5 及以上**。如果从旧版升级，先导出场地、调校设置、便携车模和回放。
+2. 选择 **3.3.2**，核对作者 `chenlz125`、插件 ID `thread-the-needle` 和运行要求。这个版本适用于 **Windows x64、GateCar 1.4.5 及以上**。如果从旧版升级，先导出场地、调校设置、便携车模和回放。
 3. 查看安装信息，确认来源可信后点击安装。安装完成后打开「插件管理」，找到该插件，点击「启用」。
-4. 回到 GateCar 顶栏，找到「场地工作室」。其他插件的入口可能在不同位置，请查看各自的使用说明。
+4. 回到 GateCar 顶栏，点击「场地工作室」，在主导航下直接切换编辑和试跑。其他插件的入口可能在不同位置，请查看各自的使用说明。
+
+启用 3.3.2 后，检查本插件的 GitHub 包时，收到可识别的首块数据后会显示下载进度条、已下载量和耗时。首次从旧版升级时尚无进度条。安装以 GateCar 的确认结果为准。
 
 ### 示例插件首次试跑
 
@@ -40,14 +42,14 @@ https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 - **以后怎么装其他插件？** 回到「插件市场 → 发现插件」，选择同一个来源，搜索插件名，核对适用车型和版本后安装。
 - **怎么更新？** 打开「插件管理 → 检查插件更新」，查看可用版本并确认更新。插件更新与 GateCar 本体更新分开操作。
 
-## 示例排错：穿针引线 3.3.1
+## 示例排错：穿针引线 3.3.2
 
-- **找不到穿针引线 3.3.1？** 先核对索引地址是否以 `/main/index.json` 结尾，再检查 GateCar 版本。目录也保留了 3.3.0、2.2.0 和适用于 GateCar 1.4.4 的 2.1.0。
+- **找不到穿针引线 3.3.2？** 先核对索引地址是否以 `/main/index.json` 结尾，再检查 GateCar 版本。目录也保留了 3.3.1、3.3.0、2.2.0 和适用于 GateCar 1.4.4 的 2.1.0。
 - **下载失败，或只显示「车模与回放」？** 在 Windows x64 上下载下方的完整安装包 `thread-the-needle.zip`，无需解压。打开「插件市场 → 安装插件 → 本地插件包」，选择 ZIP，检查版本后安装并启用。请选发布页的安装包，避开 GitHub 自动生成的 Source code 压缩包。
 
-**穿针引线 3.3.1 相关资料**（完整包已内置 Godot 4.6.3、Jolt 物理、Python 和 C/C++ 工具链）
+**穿针引线 3.3.2 相关资料**（完整包已内置 Godot 4.6.3、Jolt 物理、Python 和 C/C++ 工具链）
 
-[下载安装包](https://github.com/chenlz125/gatecar-thread-the-needle/releases/download/v3.3.1/thread-the-needle.zip) · [版本说明与校验值](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v3.3.1) · [安装与排错](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.3.1/LOCAL-SETUP.md) · [规则与验收](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.3.1/sdk/规则与验收.md)
+[下载安装包](https://github.com/chenlz125/gatecar-thread-the-needle/releases/download/v3.3.2/thread-the-needle.zip) · [版本说明与校验值](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v3.3.2) · [安装与排错](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.3.2/LOCAL-SETUP.md) · [规则与验收](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.3.2/sdk/规则与验收.md)
 
 [反馈目录收录或索引问题](https://github.com/chenlz125/gatecar-plugin-index/issues) · [反馈穿针引线使用问题](https://github.com/chenlz125/gatecar-thread-the-needle/issues)
 

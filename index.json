@@ -6,7 +6,7 @@
       "id": "thread-the-needle",
       "name": "穿针引线插件 · 场地工作室",
       "kind": "code",
-      "description": "依赖 Windows x64 版 GateCar 1.4.5 或兼容新版。3.3.1 支持滑块切换模拟 PAL 输出（80×60、160×120、320×240）、直径和高度均为 20 cm 的白色圆柱、按种子随机裁剪网格。含微型阿克曼 SW 车模、CCD、电磁、抽签计时、标定和回放。内置 Godot、Jolt、Python 和 C/C++ 工具链。270 mm 小门和 9–10 门请用「Godot 试车」。升级前请备份。",
+      "description": "依赖 Windows x64 版 GateCar 1.4.5 或兼容新版。3.3.2 在主导航下直接编辑和试跑，启用后可查看本插件包的下载进度。支持滑块切换模拟 PAL 输出（80×60、160×120、320×240）、直径和高度均为 20 cm 的白色圆柱、按种子随机裁剪网格。含微型阿克曼 SW 车模、CCD、电磁、抽签计时、标定和回放。内置 Godot、Jolt、Python 和 C/C++ 工具链。270 mm 小门和 9–10 门请用「Godot 试车」。升级前请备份。",
       "author": "chenlz125",
       "category": "穿针引线",
       "engines": [
@@ -14,6 +14,12 @@
         "front_steer"
       ],
       "versions": [
+        {
+          "version": "3.3.2",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "95df278108120fabe5e1f2a1e66377636d85da02",
+          "requires_host": ">=1.4.5"
+        },
         {
           "version": "3.3.1",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
