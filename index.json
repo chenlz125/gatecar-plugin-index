@@ -121,6 +121,26 @@
           "requires_host": ">=1.4.3"
         }
       ]
+    },
+    {
+      "id": "ju-original-extensions",
+      "name": "JU的原版功能拓展",
+      "kind": "code",
+      "description": "在运行视图的传感器下方显示档位、识别模式和算法图，修复长文件列表与编译日志重叠，支持折叠日志。默认三轮训练图增加 36 cm 电磁门与双 ADC。识别文字需要控制器按 README 输出模式标记；不含车控工程。启用后重启。",
+      "author": "Junanshow",
+      "category": "调试工具",
+      "engines": [
+        "differential",
+        "front_steer"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "commit": "ac8758f925be70a963ad1a2341f4caf4913d6baa",
+          "requires_host": ">=1.4.7",
+          "github_url": "https://github.com/Junanshow/ju-original-extensions"
+        }
+      ]
     }
   ]
 }
