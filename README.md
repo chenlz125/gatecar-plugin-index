@@ -1,6 +1,6 @@
 # GateCar 社区插件目录
 
-把这个目录添加到 GateCar，就能在「插件市场」里查找社区插件、查看兼容版本并安装。**下文仅以「穿针引线插件 · 场地工作室 3.6.0」为例。** 你可以直接搜索自己需要的插件，无需先安装穿针引线。
+把这个目录添加到 GateCar，就能在「插件市场」里查找社区插件、查看兼容版本并安装。**下文仅以「穿针引线插件 · 场地工作室 3.7.0」为例。** 你可以直接搜索自己需要的插件，无需先安装穿针引线。
 
 ## 1. 添加社区索引
 
@@ -16,16 +16,16 @@ https://raw.githubusercontent.com/chenlz125/gatecar-plugin-index/main/index.json
 
 在「发现插件」中搜索你需要的插件，核对作者、版本和运行要求，确认安装后到「插件管理」中启用。具体入口和用法请查看对应插件的说明。
 
-## 使用示例：穿针引线插件 · 场地工作室 3.6.0
+## 使用示例：穿针引线插件 · 场地工作室 3.7.0
 
 ### 安装示例插件
 
 1. 在「发现插件」中选中社区目录，搜索 **穿针引线**，打开「穿针引线插件 · 场地工作室」。
-2. 选择 **3.6.0**，核对作者 `chenlz125`、插件 ID `thread-the-needle` 和运行要求。这个版本适用于 **Windows x64、GateCar 1.4.5 及以上**。如果从旧版升级，先导出场地、调校设置、便携车模和回放。
+2. 选择 **3.7.0**，核对作者 `chenlz125`、插件 ID `thread-the-needle` 和运行要求。这个版本适用于 **Windows x64、GateCar 1.4.5 及以上**。如果从旧版升级，先导出场地、调校设置、便携车模和回放。
 3. 查看安装信息，确认来源可信后点击安装。安装完成后打开「插件管理」，找到该插件，点击「启用」。
 4. 回到 GateCar 顶栏，点击「场地工作室」，在主导航下直接切换编辑和试跑。其他插件的入口可能在不同位置，请查看各自的使用说明。
 
-GateCar 1.4.7 可显示下载、本地检查和安装进度。旧版宿主启用本插件后，可查看本插件包的下载进度。安装仍由你确认。
+GateCar 1.4.7 起可以显示下载、本地检查和安装进度。使用 [GateCar 1.4.9](https://github.com/qq735/gatecar-simulator/releases/tag/v1.4.9) 或兼容新版升级时，点「检查更新包」即可尝试复用本机已有的文件。首次安装、无法增量更新或主动选择「完整下载」时会下载完整包。检查后仍需确认安装，并在「插件管理」中重新启用。
 
 ### 示例插件首次试跑
 
@@ -42,28 +42,30 @@ GateCar 1.4.7 可显示下载、本地检查和安装进度。旧版宿主启用
 ### 用 Keil 5 工程试跑
 <!-- studio-changes -->
 
-3.6.0 新增条件暂停、故障证据定位、Keil 文件变量监视和同一份数据下的双版本指令对比。 采用软件验收，实车待验。详见[本版发布说明](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v3.6.0)。
+3.7.0 新增仿真 PID 和 Keil 变量在线调参、日志对齐、循环耗时、台架拟合与诊断报告。串口默认只读。可选 NT1 台架写入需配套固件、板端使能及逐次确认。采用软件验收，实车待验。详见[本版发布说明](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v3.7.0)。
+
+没有硬件时，打开「物理试跑 → 实车」，保留模拟设备并点击「只读连接」，即可观察波形和图像。需要试用可选协议时，先看 [NT1 模拟台架验收](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.7.0/sdk/NT1.md)。
 <!-- /studio-changes -->
 
 1. 选择「场地工作室 → 物理试跑 → 驾驶方式 → 导入 Keil 5 工程…」。选择可信的 .uvproj 或 .uvprojx，保留原工程目录。单目标自动编译，多目标先选择构建目标。
 2. 支持 Ai8051U 的 8 位 C51 和 32 位 C251 两种模式，以及 STC32G144K246、STC32G12K128、STC32G8K64、STC8H8K64U。兼容的实车 C 源码无需改写，无需安装 Keil。可先用 SDK 内的 keil-demo/NeedleCar.uvproj 试跑。
 3. 核对「通道与标定」的 ADC、PWM、启动按键和 PAL 缓冲区，点「开始试跑」。暂停后可在同一面板查看串口文本。
 
-仅运行可信源码，代码会以当前用户的权限在本机执行。插件做源码级仿真，无法直接运行 HEX、专用二进制库或芯片汇编。详见 [兼容范围与接线](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.6.0/sdk/Keil5.md) 和 [调试指南](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.6.0/sdk/调试指南.md)。
+仅运行可信源码，代码会以当前用户的权限在本机执行。插件做源码级仿真，无法直接运行 HEX、专用二进制库或芯片汇编。详见 [兼容范围与接线](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.7.0/sdk/Keil5.md) 和 [调试指南](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.7.0/sdk/调试指南.md)。
 
 ## 社区插件安装与更新
 
 - **以后怎么装其他插件？** 回到「插件市场 → 发现插件」，选择同一个来源，搜索插件名，核对适用车型和版本后安装。
 - **怎么更新？** 打开「插件管理 → 检查插件更新」，查看可用版本并确认更新。插件更新与 GateCar 本体更新分开操作。
 
-## 示例排错：穿针引线 3.6.0
+## 示例排错：穿针引线 3.7.0
 
-- **找不到穿针引线 3.6.0？** 先核对索引地址是否以 `/main/index.json` 结尾，再检查 GateCar 版本。目录也保留了 3.5.0、3.4.1、3.4.0、3.3.5、3.3.4、3.3.3、3.3.2、3.3.1、3.3.0、2.2.0 和适用于 GateCar 1.4.4 的 2.1.0。
+- **找不到穿针引线 3.7.0？** 先核对索引地址是否以 `/main/index.json` 结尾，再检查 GateCar 版本。目录也保留了 3.6.0、3.5.0、3.4.1、3.4.0、3.3.5、3.3.4、3.3.3、3.3.2、3.3.1、3.3.0、2.2.0 和适用于 GateCar 1.4.4 的 2.1.0。
 - **下载失败，或只显示「车模与回放」？** 在 Windows x64 上下载下方的完整安装包 `thread-the-needle.zip`，无需解压。打开「插件市场 → 安装插件 → 本地插件包」，选择 ZIP，检查版本后安装并启用。请选发布页的安装包，避开 GitHub 自动生成的 Source code 压缩包。
 
-**穿针引线 3.6.0 相关资料**（完整包已内置 Godot 4.6.3、Jolt 物理、Python 和 C/C++ 工具链）
+**穿针引线 3.7.0 相关资料**（完整包已内置 Godot 4.6.3、Jolt 物理、Python 和 C/C++ 工具链）
 
-[下载安装包](https://github.com/chenlz125/gatecar-thread-the-needle/releases/download/v3.6.0/thread-the-needle.zip) · [版本说明与校验值](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v3.6.0) · [安装与排错](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.6.0/LOCAL-SETUP.md) · [规则与验收](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.6.0/sdk/规则与验收.md)
+[下载安装包](https://github.com/chenlz125/gatecar-thread-the-needle/releases/download/v3.7.0/thread-the-needle.zip) · [版本说明与校验值](https://github.com/chenlz125/gatecar-thread-the-needle/releases/tag/v3.7.0) · [安装与排错](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.7.0/LOCAL-SETUP.md) · [规则与验收](https://github.com/chenlz125/gatecar-thread-the-needle/blob/v3.7.0/sdk/规则与验收.md)
 
 [反馈目录收录或索引问题](https://github.com/chenlz125/gatecar-plugin-index/issues) · [反馈穿针引线使用问题](https://github.com/chenlz125/gatecar-thread-the-needle/issues)
 
