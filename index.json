@@ -6,7 +6,7 @@
       "id": "thread-the-needle",
       "name": "穿针引线插件 · 场地工作室",
       "kind": "code",
-      "description": "依赖 Windows x64 版 GateCar 1.4.5 或兼容新版。3.4.1 修复暂停续跑、单步录制和 PAL 尺寸识别。支持 F5 重新试跑、增量编译、查看出错代码、仿真串口筛选与导出、调试区拖动、数据置顶和直接导入 GateCar CSV / GC1。 支持 Ai8051U（C51 / C251）、STC32G144K246、STC32G12K128、STC32G8K64 和 STC8H8K64U。打开「场地工作室 → 物理试跑 → Keil 工程」，选择可信的 .uvproj 或 .uvprojx。兼容的应用源码可直接编译试跑，无需安装 Keil。源码级仿真，无法直接执行 HEX、专用二进制库或芯片汇编。内置 Godot、Jolt、Python、C/C++ 工具链及微型阿克曼 SW 车模。支持 PAL、CCD、电磁、标定、回放和场地编辑。软件验收通过，实车待验。升级前请备份。",
+      "description": "依赖 Windows x64 版 GateCar 1.4.5 或兼容新版。3.5.0 新增 5 ms 电磁波形、PAL / CCD 四图联动与只读实车数据。可直接导入 GC1、GV1、GateCar CSV、逐飞示波器二进制和自定义列文本。点击试跑底部的「波形」「视觉」或「实车」使用。 支持 Ai8051U（C51 / C251）、STC32G144K246、STC32G12K128、STC32G8K64 和 STC8H8K64U。打开「场地工作室 → 物理试跑 → Keil 工程」，选择可信的 .uvproj 或 .uvprojx。兼容的应用源码可直接编译试跑，无需安装 Keil。源码级仿真，无法直接执行 HEX、专用二进制库或芯片汇编。内置 Godot、Jolt、Python、C/C++ 工具链及微型阿克曼 SW 车模。支持 PAL、CCD、电磁、标定、回放和场地编辑。软件验收通过，实车待验。升级前请备份。",
       "author": "chenlz125",
       "category": "穿针引线",
       "engines": [
@@ -14,6 +14,12 @@
         "front_steer"
       ],
       "versions": [
+        {
+          "version": "3.5.0",
+          "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
+          "commit": "acc1bce63bf4bdb2f5544db0d7e4d8b987f888c2",
+          "requires_host": ">=1.4.5"
+        },
         {
           "version": "3.4.1",
           "github_url": "https://github.com/chenlz125/gatecar-thread-the-needle",
